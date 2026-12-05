@@ -1,0 +1,68 @@
+{
+  "clean_rows": 52704,
+  "duplicate_rows_removed": 1,
+  "missing_timestamps_filled": 9,
+  "numpy": "2.4.6",
+  "old_rows": 52696,
+  "output_sha256": {
+    "duplicates.csv": "eddf5953186d602b09b4900fc867c03d4dc09acf7f781a704cf3517fa9af8a19",
+    "repairs.csv": "d60fe358c889586fda2e9f29c3bb83a982ecdff27b31c4d5ba05c156dbd84cab",
+    "weather_target_clean.npz": "84a7b347281e68267038340d0a74e80a54f27b2f267efb46b0fd447d50a6089a"
+  },
+  "pandas": "3.0.3",
+  "policy": "target-only; keep first duplicate; 10-minute reindex; causal previous-observation fill in training only",
+  "regimes": {
+    "0.1": {
+      "gaps_filled": 0,
+      "mean": 422.80403903662335,
+      "n_train": 3689,
+      "old_train_start": 33198,
+      "sd": 24.539466298003205,
+      "sentinel_filled": 0,
+      "train_end": 36895,
+      "train_end_exclusive": "2020-09-13 05:20:00",
+      "train_start": 33206,
+      "train_start_time": "2020-08-18 14:30:00",
+      "windows": 3570
+    },
+    "0.25": {
+      "gaps_filled": 0,
+      "mean": 422.6693667244482,
+      "n_train": 9222,
+      "old_train_start": 27665,
+      "sd": 23.249651723549814,
+      "sentinel_filled": 16,
+      "train_end": 36895,
+      "train_end_exclusive": "2020-09-13 05:20:00",
+      "train_start": 27673,
+      "train_start_time": "2020-07-11 04:20:00",
+      "windows": 9103
+    },
+    "1.0": {
+      "gaps_filled": 9,
+      "mean": 425.17282822041966,
+      "n_train": 36895,
+      "old_train_start": 0,
+      "sd": 18.194162621805038,
+      "sentinel_filled": 50,
+      "train_end": 36895,
+      "train_end_exclusive": "2020-09-13 05:20:00",
+      "train_start": 0,
+      "train_start_time": "2020-01-01 00:10:00",
+      "windows": 36776
+    }
+  },
+  "scarce_10pct_target_unchanged": true,
+  "sentinel_filled": 50,
+  "source_historical_npy_sha256": "bf5014da5724795b91ce862de5245018568064b86daa5ad49b207ecb76b81a03",
+  "source_raw_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+  "source_script_sha256": "09f243e325bfba98c7af19c590eb8f0a6c9c7fe9a00d2f80f241dc12f17f80d0",
+  "status": "preprocessing_only_not_forecasting_evidence",
+  "test_start": 42164,
+  "test_start_time": "2020-10-19 19:30:00",
+  "test_target_and_timestamps_unchanged": true,
+  "train_end": 36895,
+  "validation_start_time": "2020-09-13 05:20:00",
+  "validation_target_and_timestamps_unchanged": true,
+  "version": "phase26b_weather_clean_v1"
+}

@@ -1,0 +1,8 @@
+domain,arm,reference,delta_mse_pct,delta_mae_pct
+electricity,vae,duplicate_real,-5.502222657682015,-3.7310171327124664
+electricity,vae,step_baseline,-4.7681766261979615,-3.1969243088621924
+weather,timegan,duplicate_real,2.979981731529468,3.4523690114987904
+weather,timegan,step_baseline,-3.858483412938119,-3.4249611790784895
+weather,timegan,vae,5.356612406457462,4.200512370907205
+weather,vae,duplicate_real,-2.863734907611298,-0.6394836861965625
+weather,vae,step_baseline,-11.392440925455816,-7.010145439530663

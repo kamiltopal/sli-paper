@@ -1,0 +1,17 @@
+study,domain,representation,policy,arm,reference,delta_mse_pct,delta_mae_pct
+interaction,weather,centered,coarse,timegan,vae,-3.0271351425367157,-0.779586259716933
+interaction,weather,centered,fine,timegan,vae,-6.233697178173472,-2.2466356900515487
+interaction,weather,original,coarse,timegan,vae,-50.35998640137286,-31.04856818455174
+interaction,weather,original,fine,timegan,vae,-50.47174011129077,-30.073463049647444
+replication,electricity,centered,coarse,duplicate_real,step_baseline,0.16585448907224798,0.08188576508021406
+replication,electricity,centered,coarse,vae,duplicate_real,-3.860975372977704,-2.6638330388864873
+replication,electricity,centered,coarse,vae,step_baseline,-4.14994289968022,-2.508309309282714
+replication,electricity,centered,fine,duplicate_real,step_baseline,0.7089347086726483,0.8737298634187707
+replication,electricity,centered,fine,vae,duplicate_real,-3.8377004382470825,-2.7030798097210704
+replication,electricity,centered,fine,vae,step_baseline,-3.5333598936767743,-2.042493786935007
+replication,weather,centered,coarse,duplicate_real,step_baseline,-1.8577362531954522,-0.5199699172547367
+replication,weather,centered,coarse,vae,duplicate_real,1.6553951864526573,0.8431978962751163
+replication,weather,centered,coarse,vae,step_baseline,0.7740886515231415,1.2147060936175458
+replication,weather,centered,fine,duplicate_real,step_baseline,2.0044477712462094,1.2045868263532933
+replication,weather,centered,fine,vae,duplicate_real,0.578653206615154,1.2948822357176648
+replication,weather,centered,fine,vae,step_baseline,1.48548169973316,2.18552280695965

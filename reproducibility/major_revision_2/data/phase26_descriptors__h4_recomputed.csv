@@ -1,0 +1,11 @@
+scope,policy,n_cells,tp,tn,fp,fn,positive_recall,negative_recall,balanced_accuracy,mcc,mean_realized_delta_pct
+historical_fixed_epoch,always,1458,332,0,1126,0,1.0,0.0,0.5,,9.141739591784317
+historical_fixed_epoch,h4_validation,1458,7,1114,12,325,0.02108433734939759,0.9893428063943162,0.5052135718718569,0.038556393168831804,0.014404598616948103
+historical_fixed_epoch,if_scarce,1458,321,475,651,11,0.9668674698795181,0.4218472468916519,0.694357358385585,0.3457943980976854,6.153043103039253
+historical_fixed_epoch,never,1458,0,1126,0,332,0.0,1.0,0.5,,0.0
+historical_fixed_epoch,oracle_test_only,1458,332,1126,0,0,1.0,1.0,1.0,1.0,-0.9508099137358381
+matched_dlinear,always,27,0,0,27,0,,0.0,,,3.7985111167942374
+matched_dlinear,h4_validation,27,0,27,0,0,,1.0,,,0.0
+matched_dlinear,if_scarce,27,0,9,18,0,,0.3333333333333333,,,1.6776536743452322
+matched_dlinear,never,27,0,27,0,0,,1.0,,,0.0
+matched_dlinear,oracle_test_only,27,0,27,0,0,,1.0,,,0.0

@@ -1,0 +1,16 @@
+mode,arm,reference,n,median_delta_mse_pct,median_delta_mae_pct
+channel_mixing,conditional_vae,duplicate_real,2,-4.0184265834417365,-1.5861842955847694
+channel_mixing,conditional_vae,step_baseline,2,-3.584757879373873,-1.4426275734198801
+channel_mixing,conditional_vae,unconditional_vae,2,-2.078892457734105,-0.5924828811727179
+channel_mixing,unconditional_vae,duplicate_real,2,-2.0014228797411104,-1.0042602370869846
+channel_mixing,unconditional_vae,step_baseline,2,-1.541852554597517,-0.8542637833427125
+independent_fusion,conditional_vae,duplicate_real,2,-7.429552672623191,-2.5211527222426144
+independent_fusion,conditional_vae,step_baseline,2,-6.083034262459447,-2.202183247512707
+independent_fusion,conditional_vae,unconditional_vae,2,-4.906881446053863,-1.557012409105174
+independent_fusion,unconditional_vae,duplicate_real,2,-2.6146252312755633,-0.9695320874822888
+independent_fusion,unconditional_vae,step_baseline,2,-1.2228496573779835,-0.6487220695676588
+target_only,conditional_vae,duplicate_real,2,-4.374941218481737,-1.0859172020372565
+target_only,conditional_vae,step_baseline,2,-5.699070676127121,-1.1337199276329424
+target_only,conditional_vae,unconditional_vae,2,-1.916025409575378,-0.08567155623071532
+target_only,unconditional_vae,duplicate_real,2,-2.3418174135930725,-0.9718781981772839
+target_only,unconditional_vae,step_baseline,2,-3.691887672039312,-1.0165414507991133

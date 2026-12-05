@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-15",
+  "scientific_commit": "11025524c57f6d1d10c15301921a926676ccdf33",
+  "branches": {
+    "main": "738f8d207bd7c62a3f9a6fdcfef12c5f165c8de5",
+    "revision/asoc-major-2026": "11025524c57f6d1d10c15301921a926676ccdf33",
+    "snapshot/pre-revision-local-2026-11-05": "f3c643c1ec8be9df223a909a47339096eccdc403"
+  },
+  "main_revision_merge_base": "371a6ccd6e91e87877065727adb4da99d4391c95",
+  "revision_ahead_main": 22,
+  "main_ahead_revision": 2,
+  "main_only_changed_paths": [
+    "README.md"
+  ],
+  "revision_ahead_snapshot": 21,
+  "remote_mutations": false,
+  "remote_merge_status": "Not performed: GitHub write approval denied",
+  "archive_checks": {
+    "historical": 710,
+    "phase20_crosscheck": 318,
+    "phase21": 8960,
+    "total": 9988,
+    "passed": 9988
+  },
+  "source_checks": {
+    "exact": 3,
+    "CRLF": 4,
+    "prepared_arrays_exact": 2,
+    "raw_csv_not_rechecked": 2
+  },
+  "scope": "Read-only archived numerical reanalysis and source fingerprint verification; no new training, no assertion of byte-identical GPU retraining."
+}

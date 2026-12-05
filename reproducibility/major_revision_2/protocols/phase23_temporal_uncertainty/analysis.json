@@ -1,0 +1,29 @@
+{
+  "phase": "23_temporal_uncertainty_v1",
+  "reviewer": "ROUND2-R2.2",
+  "config_id": "8e16613654a78ad3fbdf7a00facd40037b4d2c8d0b7ac8ed46e6a0aeeac34d54",
+  "protocol_sha256": "067fb1731dc9e4c256d0c8a8717a1ef87ac4aa0b4e6b41cc82e1df11d539873a",
+  "pool_sha256": {
+    "0": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d",
+    "1": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210",
+    "2": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352",
+    "3": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab",
+    "4": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+  },
+  "records": 140,
+  "n_origins": 3462,
+  "seed": 2302,
+  "replicates": 10000,
+  "blocks": [
+    24,
+    168,
+    336
+  ],
+  "primary_block": 168,
+  "method": "noncircular moving block percentile intervals; shared draws; equal seed/pool weights",
+  "estimand": "mean over test origins of seed-averaged (pool-averaged VAE minus shared real control) loss",
+  "scope": "fixed trained models and observed test period; pointwise descriptive intervals, not independent seed/pool inference or cross-domain generalization",
+  "design_status": "post-review analysis of existing predictions; not prospective preregistration",
+  "numpy": "2.4.6",
+  "script_sha256": "52f938d1e7fbdbfe88d11ec3443639082a146f64f0b8025692e05d6c08468bb2"
+}

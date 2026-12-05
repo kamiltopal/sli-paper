@@ -1,0 +1,6 @@
+{
+  "gpu": "NVIDIA GeForce MX130",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "numpy": "2.4.6"
+}

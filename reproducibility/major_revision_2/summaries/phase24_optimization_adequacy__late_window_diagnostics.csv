@@ -1,0 +1,4 @@
+arm,n_fits,median_late_minus_previous,n_late_window_lower,n_late_window_equal
+step_baseline,20,-0.008739968256567365,15,0
+duplicate_real,20,-0.011588646174864936,15,0
+vae,100,0.00844621445534069,29,0

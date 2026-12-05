@@ -1,0 +1,231 @@
+{
+  "version": "phase20_last_value_target_v1",
+  "config": {
+    "regime": 0.1,
+    "lookback": 96,
+    "horizon": 24,
+    "batch_size": 64,
+    "epochs": 10,
+    "lr": 0.001,
+    "model": "itransformer_lite_target_last_value",
+    "reps": [
+      0,
+      1,
+      2
+    ],
+    "pool_seeds": [
+      0,
+      1
+    ],
+    "ridge_alpha": 1.0
+  },
+  "data_sha256": {
+    "weather": "bf5014da5724795b91ce862de5245018568064b86daa5ad49b207ecb76b81a03",
+    "electricity": "c5fcd66ef85a284a7227fb4373a76e9c6d7469eed5f8ed6412598c8d981927ab"
+  },
+  "raw_sha256": {
+    "weather": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "electricity": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066"
+  },
+  "reference_sha256": "93b74d5ad9ba2cd480dfc4f11bfb6dc37ab56fc1937acd66d7909c43486e21db",
+  "source_sha256": {
+    "scripts/asoc_phase20_adequacy.py": "7b16c5e9237baf785553a26736badf7efeab5e6207545dba7e2bf023a5ca9b60",
+    "scripts/asoc_real_timegan.py": "5d79f6022575e29de49afe6ca0c0c70aaa96800bc1facc1030167e0705096c2e",
+    "scripts/asoc_budget_controls.py": "44af3ad938ed69f33638cad5da86db79c4dca6d7e66af56643a58c34b85f5804",
+    "src/data.py": "7af40dd46195fca2890a9367f354cf6fc7346c77140530060c26c4c2b66f5020",
+    "src/models.py": "bc6d93d5cf91343b012f33754c3b8a87e55485029b74fad533c90d8cb7f73356",
+    "src/generators.py": "2736293d7b7d0702b8099b8e542c4927536f7aab6f5f5231fd38bd517f43be36"
+  },
+  "weather_pool_sha256": {
+    "vae": [
+      "05b7f6c898c7eb2492448633bb876480d2da20305b808247c6462e32ba3df373",
+      "b2f3e314dd29932296872f41b26765fb37a2f0e5c03b0e4fb4594e586f989cdc"
+    ],
+    "timegan": [
+      "b254bb606a5862292bab416dc3f3f4418dc322adc49bc5f56e5befb84f866f09",
+      "af01578131208f25ef5f1115e239aa896a5cc8381f121df5dbfeaf713dee6524"
+    ]
+  },
+  "jobs": [
+    [
+      "weather",
+      0,
+      "step_baseline",
+      -1
+    ],
+    [
+      "weather",
+      0,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "weather",
+      0,
+      "vae",
+      0
+    ],
+    [
+      "weather",
+      0,
+      "timegan",
+      0
+    ],
+    [
+      "electricity",
+      0,
+      "step_baseline",
+      -1
+    ],
+    [
+      "electricity",
+      0,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "electricity",
+      0,
+      "vae",
+      0
+    ],
+    [
+      "weather",
+      0,
+      "vae",
+      1
+    ],
+    [
+      "weather",
+      0,
+      "timegan",
+      1
+    ],
+    [
+      "electricity",
+      0,
+      "vae",
+      1
+    ],
+    [
+      "weather",
+      1,
+      "step_baseline",
+      -1
+    ],
+    [
+      "weather",
+      1,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "weather",
+      1,
+      "vae",
+      0
+    ],
+    [
+      "weather",
+      1,
+      "timegan",
+      0
+    ],
+    [
+      "weather",
+      1,
+      "vae",
+      1
+    ],
+    [
+      "weather",
+      1,
+      "timegan",
+      1
+    ],
+    [
+      "electricity",
+      1,
+      "step_baseline",
+      -1
+    ],
+    [
+      "electricity",
+      1,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "electricity",
+      1,
+      "vae",
+      0
+    ],
+    [
+      "electricity",
+      1,
+      "vae",
+      1
+    ],
+    [
+      "weather",
+      2,
+      "step_baseline",
+      -1
+    ],
+    [
+      "weather",
+      2,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "weather",
+      2,
+      "vae",
+      0
+    ],
+    [
+      "weather",
+      2,
+      "timegan",
+      0
+    ],
+    [
+      "weather",
+      2,
+      "vae",
+      1
+    ],
+    [
+      "weather",
+      2,
+      "timegan",
+      1
+    ],
+    [
+      "electricity",
+      2,
+      "step_baseline",
+      -1
+    ],
+    [
+      "electricity",
+      2,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "electricity",
+      2,
+      "vae",
+      0
+    ],
+    [
+      "electricity",
+      2,
+      "vae",
+      1
+    ]
+  ]
+}

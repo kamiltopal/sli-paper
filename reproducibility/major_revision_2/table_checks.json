@@ -1,0 +1,416 @@
+{
+  "status": "PASS",
+  "numeric_checks": 68,
+  "index_links": 51,
+  "scope": "Tables 10\u201313 printed values; Table 11 intervals checked against saved bootstrap, not resampled; no independent retraining",
+  "checks": [
+    {
+      "item": "T10 electricity coarse dup MSE",
+      "computed": -3.86097537297771,
+      "printed": -3.86,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity coarse step MSE",
+      "computed": -4.149942899680214,
+      "printed": -4.15,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity coarse dup MAE",
+      "computed": -2.6638330388864873,
+      "printed": -2.66,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity coarse control contrast",
+      "computed": 1.8966912361101373,
+      "printed": 1.9,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity coarse dual wins",
+      "computed": 93,
+      "printed": 93,
+      "decimal_places": 0
+    },
+    {
+      "item": "T10 electricity fine dup MSE",
+      "computed": -3.837700438247099,
+      "printed": -3.84,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity fine step MSE",
+      "computed": -3.5333598936767743,
+      "printed": -3.53,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity fine dup MAE",
+      "computed": -2.7030798097210704,
+      "printed": -2.7,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity fine control contrast",
+      "computed": 1.953840322468603,
+      "printed": 1.95,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 electricity fine dual wins",
+      "computed": 90,
+      "printed": 90,
+      "decimal_places": 0
+    },
+    {
+      "item": "T10 weather coarse dup MSE",
+      "computed": 1.6553951864526684,
+      "printed": 1.66,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather coarse step MSE",
+      "computed": 0.7740886515231415,
+      "printed": 0.77,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather coarse dup MAE",
+      "computed": 0.8431978962751052,
+      "printed": 0.84,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather coarse control contrast",
+      "computed": 7.672623111383553,
+      "printed": 7.67,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather coarse dual wins",
+      "computed": 32,
+      "printed": 32,
+      "decimal_places": 0
+    },
+    {
+      "item": "T10 weather fine dup MSE",
+      "computed": 0.578653206615154,
+      "printed": 0.58,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather fine step MSE",
+      "computed": 1.4854816997331821,
+      "printed": 1.49,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather fine dup MAE",
+      "computed": 1.2948822357176537,
+      "printed": 1.29,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather fine control contrast",
+      "computed": 5.4556927279937275,
+      "printed": 5.46,
+      "decimal_places": 2
+    },
+    {
+      "item": "T10 weather fine dual wins",
+      "computed": 33,
+      "printed": 33,
+      "decimal_places": 0
+    },
+    {
+      "item": "T11 coarse duplicate_real weighted quarter mean",
+      "computed": -0.021366458689944058,
+      "printed": -0.02137,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 24 low",
+      "computed": -0.034710740412717496,
+      "printed": -0.03471,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 24 high",
+      "computed": -0.008531923271472895,
+      "printed": -0.00853,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 168 low",
+      "computed": -0.03415577709849259,
+      "printed": -0.03416,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 168 high",
+      "computed": -0.0009992110681750841,
+      "printed": -0.001,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 336 low",
+      "computed": -0.03075835267690723,
+      "printed": -0.03076,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse duplicate_real 336 high",
+      "computed": 0.0019879436083258656,
+      "printed": 0.00199,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline weighted quarter mean",
+      "computed": -0.021130084709877955,
+      "printed": -0.02113,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 24 low",
+      "computed": -0.03400194384609877,
+      "printed": -0.034,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 24 high",
+      "computed": -0.009098913382012864,
+      "printed": -0.0091,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 168 low",
+      "computed": -0.03330463443650409,
+      "printed": -0.0333,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 168 high",
+      "computed": -0.0020611616113746546,
+      "printed": -0.00206,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 336 low",
+      "computed": -0.029497554892608427,
+      "printed": -0.0295,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 coarse step_baseline 336 high",
+      "computed": 0.00022881612947615325,
+      "printed": 0.00023,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real weighted quarter mean",
+      "computed": -0.02120439078858561,
+      "printed": -0.0212,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 24 low",
+      "computed": -0.031319760275104906,
+      "printed": -0.03132,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 24 high",
+      "computed": -0.011314373653381494,
+      "printed": -0.01131,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 168 low",
+      "computed": -0.02977377121786585,
+      "printed": -0.02977,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 168 high",
+      "computed": -0.008780164568930326,
+      "printed": -0.00878,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 336 low",
+      "computed": -0.0265736481134898,
+      "printed": -0.02657,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine duplicate_real 336 high",
+      "computed": -0.007603751562300326,
+      "printed": -0.0076,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline weighted quarter mean",
+      "computed": -0.016024197933022236,
+      "printed": -0.01602,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 24 low",
+      "computed": -0.02652795574037426,
+      "printed": -0.02653,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 24 high",
+      "computed": -0.0060172623358706176,
+      "printed": -0.00602,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 168 low",
+      "computed": -0.026297842296205163,
+      "printed": -0.0263,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 168 high",
+      "computed": -0.0006543571695807883,
+      "printed": -0.00065,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 336 low",
+      "computed": -0.02336856743968623,
+      "printed": -0.02337,
+      "decimal_places": 5
+    },
+    {
+      "item": "T11 fine step_baseline 336 high",
+      "computed": 0.0018624908627465431,
+      "printed": 0.00186,
+      "decimal_places": 5
+    },
+    {
+      "item": "T12 dlinear 350 step_baseline",
+      "computed": -0.5267132180807266,
+      "printed": -0.53,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 dlinear 350 duplicate_real",
+      "computed": 1.7575146343253967,
+      "printed": 1.76,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 dlinear 1050 step_baseline",
+      "computed": 1.2098915720071712,
+      "printed": 1.21,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 dlinear 1050 duplicate_real",
+      "computed": -0.6826724319562327,
+      "printed": -0.68,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 patchtst 350 step_baseline",
+      "computed": 0.8070298155461453,
+      "printed": 0.81,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 patchtst 350 duplicate_real",
+      "computed": 0.1360845649060083,
+      "printed": 0.14,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 patchtst 1050 step_baseline",
+      "computed": 0.8070298155461453,
+      "printed": 0.81,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 patchtst 1050 duplicate_real",
+      "computed": 0.1360845649060083,
+      "printed": 0.14,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 itransformer 350 step_baseline",
+      "computed": -2.505329963864244,
+      "printed": -2.51,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 itransformer 350 duplicate_real",
+      "computed": -0.3000157919353319,
+      "printed": -0.3,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 itransformer 1050 step_baseline",
+      "computed": -2.505329963864244,
+      "printed": -2.51,
+      "decimal_places": 2
+    },
+    {
+      "item": "T12 itransformer 1050 duplicate_real",
+      "computed": -0.3000157919353319,
+      "printed": -0.3,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 0.25 coarse step_baseline",
+      "computed": -3.678367822409617,
+      "printed": -3.68,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 0.25 coarse duplicate_real",
+      "computed": 2.2244617466960244,
+      "printed": 2.22,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 0.25 fine step_baseline",
+      "computed": 6.451049004281509,
+      "printed": 6.45,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 0.25 fine duplicate_real",
+      "computed": 1.7111607277241063,
+      "printed": 1.71,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 1.0 coarse step_baseline",
+      "computed": 7.533724959458333,
+      "printed": 7.53,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 1.0 coarse duplicate_real",
+      "computed": 7.965528208837153,
+      "printed": 7.97,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 1.0 fine step_baseline",
+      "computed": 2.141983503664383,
+      "printed": 2.14,
+      "decimal_places": 2
+    },
+    {
+      "item": "T13 1.0 fine duplicate_real",
+      "computed": 4.9508428916119005,
+      "printed": 4.95,
+      "decimal_places": 2
+    }
+  ]
+}

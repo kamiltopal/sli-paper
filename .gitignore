@@ -1,4 +1,3 @@
-@"
 .idea/
 data/synthetic/*.npy
 results/*.csv
@@ -13,5 +12,3 @@ data/real/epias/Piyasa_Takas_Fiyati-01012024-01012025.csv
 data/real/epias/Piyasa_Takas_Fiyati-01012025-01012026.csv
 data/real/epias/Piyasa_Takas_Fiyati-01012026-06072026.csv
 data/real/traffic/traffic.csv
-
-"@ | Out-File -FilePath .gitignore -Encoding ascii

@@ -1,0 +1,7 @@
+arm,policy,n_fits,min_step,q25_step,median_step,q75_step,max_step,first_count,final_count,late_ge_280_count,median_final_minus_best
+step_baseline,fine,20,10,28.75,37.5,50.0,75,0,0,0,0.16343130156843058
+step_baseline,coarse,20,35,35.0,35.0,43.75,70,15,0,0,0.14242659088803852
+duplicate_real,fine,20,10,25.0,37.5,41.25,70,0,0,0,0.1798582854176567
+duplicate_real,coarse,20,35,35.0,35.0,43.75,70,15,0,0,0.1586652779051811
+vae,fine,100,20,40.0,57.5,71.25,195,0,0,0,0.10009207890206728
+vae,coarse,100,35,35.0,35.0,70.0,175,56,0,0,0.09098729395246524

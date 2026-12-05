@@ -1,0 +1,977 @@
+{
+  "version": "24b_long_budget_v1",
+  "reviewers": [
+    "ROUND2-R2.3",
+    "ROUND2-R6.4"
+  ],
+  "jobs": [
+    [
+      0,
+      "step_baseline",
+      -1
+    ],
+    [
+      0,
+      "duplicate_real",
+      -1
+    ],
+    [
+      0,
+      "vae",
+      0
+    ],
+    [
+      0,
+      "vae",
+      1
+    ],
+    [
+      1,
+      "step_baseline",
+      -1
+    ],
+    [
+      1,
+      "duplicate_real",
+      -1
+    ],
+    [
+      1,
+      "vae",
+      0
+    ],
+    [
+      1,
+      "vae",
+      1
+    ],
+    [
+      2,
+      "step_baseline",
+      -1
+    ],
+    [
+      2,
+      "duplicate_real",
+      -1
+    ],
+    [
+      2,
+      "vae",
+      0
+    ],
+    [
+      2,
+      "vae",
+      1
+    ],
+    [
+      3,
+      "step_baseline",
+      -1
+    ],
+    [
+      3,
+      "duplicate_real",
+      -1
+    ],
+    [
+      3,
+      "vae",
+      0
+    ],
+    [
+      3,
+      "vae",
+      1
+    ],
+    [
+      4,
+      "step_baseline",
+      -1
+    ],
+    [
+      4,
+      "duplicate_real",
+      -1
+    ],
+    [
+      4,
+      "vae",
+      0
+    ],
+    [
+      4,
+      "vae",
+      1
+    ]
+  ],
+  "budgets": [
+    350,
+    1050
+  ],
+  "grids": {
+    "fine": 5,
+    "coarse": 35
+  },
+  "phase21_config": "8e16613654a78ad3fbdf7a00facd40037b4d2c8d0b7ac8ed46e6a0aeeac34d54",
+  "phase21_protocol_sha256": "067fb1731dc9e4c256d0c8a8717a1ef87ac4aa0b4e6b41cc82e1df11d539873a",
+  "source_sha256": {
+    "scripts/asoc_phase24b_long_budget.py": "d98b35364dfa62880dfde44c36d0c8512dc08810ef68b19994bbe9ebf1d7d2e2",
+    "scripts/asoc_phase23_temporal_uncertainty.py": "52f938d1e7fbdbfe88d11ec3443639082a146f64f0b8025692e05d6c08468bb2"
+  },
+  "input_records": [
+    {
+      "record": "replication_electricity_centered_0_duplicate_real_-1.json",
+      "record_sha256": "26a9e3473f9be93b71b819d31fa39b86b179036f1c78cdb07dcc4b32d6bfe207",
+      "origin_sha256": "fcaf9b61d59fa4f1ef782cfed94b7bcd21922ae2360f793a8d64eb5a404257f3",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_0_step_baseline_-1.json",
+      "record_sha256": "bde7045fff233227734a01d0abb9dc6f9786eca2c698fb7c5e2fa5dd34576a9e",
+      "origin_sha256": "595707e1bdcccfad5ac6575bedb3c83ceb5db6389ab9c45cfa0b7d80984f441f",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_0_vae_0.json",
+      "record_sha256": "c3619af700b30e58e5ada02fb21ccdd645d850e28bdc27d12edb2d79ccd1ad6b",
+      "origin_sha256": "3dd4cacba41e1a569337187d3e6858d77139c76f22d44f3feb4b002e43b9550e",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_0_vae_1.json",
+      "record_sha256": "159923ae8152c61e099ccde63fb4eea1ccd31aff0bba7dc8ecf74739e9cb9ee3",
+      "origin_sha256": "16fc8fef7e739e8dca9d596971060fe83455099a21941a80b3843aec0a049f01",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_0_vae_2.json",
+      "record_sha256": "d51f6a9425e95e23341a36a9dfca0f3036c9dba6d533ea57dba21322b8395b9a",
+      "origin_sha256": "5bd3f5c56d1e1437f6a318e219ac4d875dbd8925f80829295aef9761d01801a7",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_0_vae_3.json",
+      "record_sha256": "b0ce63506d34ae6337e545142f24ee144fd7969b521d68e059385fcb45910b48",
+      "origin_sha256": "dbd027b4f1f34551ae5b442be48d5740163b9ad6ca36cb6c604aa7a3dbf542c0",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_0_vae_4.json",
+      "record_sha256": "2aeff59be0c18a9054c68c24992b2dbcc7921ad846a25d8a67745a98b94b8d5b",
+      "origin_sha256": "fd9fdb8ffa1a134266f50e5f02531a1c714a904a8d52674bde5b52c5a23ae373",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_1_duplicate_real_-1.json",
+      "record_sha256": "d540773005f725109386ad13b614b2c4da96b3add27c2811d1d4849b24e8db71",
+      "origin_sha256": "59e545766c7fe50645cfe3fcd2417fefbf9b56a290ddf63ad8cf00fbf83143d7",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_1_step_baseline_-1.json",
+      "record_sha256": "4a20b49d87cb34853e43f4fc75190e1b661551e6392833354e38f9aaddee089f",
+      "origin_sha256": "235cc956ebf2561e3ee75cc4877ab8be0b7260810168fb39a255dc25796a39e3",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_1_vae_0.json",
+      "record_sha256": "b14410122199bae91edf3f6fe6bb7418e86c78c47a1a1f37270a55f66ccf6332",
+      "origin_sha256": "b2523c2be880308089a390d36d8f6a1f88f0c5a22784dc2ec52e67e386c56fde",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_1_vae_1.json",
+      "record_sha256": "ed8f348f019403f07b35247950172f83187d8a33d37305cd195c3e3d96f0dadf",
+      "origin_sha256": "3f90ba7611cb9a468e6c8787d2c037b854b4a072371dbb508bde3d3e2dca22b9",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_1_vae_2.json",
+      "record_sha256": "12b58b69fbd2cbdf4f54e4a21f2b24e0fd25a32b782486a5eed7afd6a2813a42",
+      "origin_sha256": "16b4567f0703d46c1f41b929f9d03311156d6f0fdccfb73c5e4abb2197faefb8",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_1_vae_3.json",
+      "record_sha256": "236e4040d5db3b4f687ecce9d7c2d9a8f81c47492294480515370544e8b51aa4",
+      "origin_sha256": "b435898965c71d5d298d9a19852737494e97bd99a8fb064ed2e770107202aea5",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_1_vae_4.json",
+      "record_sha256": "99db0ce824e6e6a1a9136dd709695be803c8d83bbb547ee3b269ffd86f81ff45",
+      "origin_sha256": "4cbca3a9f27093873593b38ce2708c5056172c81035ac49dc3172bfa0e1382dc",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_2_duplicate_real_-1.json",
+      "record_sha256": "540eaf5768b00791550e4f5a50a81ead9ab0ab62a32baa01641c84c7947b15a4",
+      "origin_sha256": "acf5003772226b2f09eb45733d1beaccccd2dbc9d822fcd50a66e37b67f2e5f1",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_2_step_baseline_-1.json",
+      "record_sha256": "4cdec1436175b48f5a0da64b689afe8a781c147c6c33e746556a4fab9897ca28",
+      "origin_sha256": "cc9be6f8ab78ad8f9b6b4d35688dd65a680cab7208956dd543441c865ab55fc6",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_2_vae_0.json",
+      "record_sha256": "4dda63f17e0c7d5f6c314c26e6889d08a4b887882e28c216401306a9fc5784d1",
+      "origin_sha256": "95bcd073e2e995df1fb6b32b0d935f3d8d3b9c47ac9a8c8a5c2cac81e3240d16",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_2_vae_1.json",
+      "record_sha256": "ed83b09ffd92f96f1a58374ddb45912596b263e8bce945b40ef2be213cf11eec",
+      "origin_sha256": "588d1c8d3bd902dd2b5f1f6efb903ba9f993411017146c8c67d50865eafcb8d3",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_2_vae_2.json",
+      "record_sha256": "cb6173cd78a9f7359daf8cce8652fb67562c71ce713681fa41d8cb3c79f09a6b",
+      "origin_sha256": "52262a30dab33bf642c3dc78fcec62dcd118f5986ddcaed13e213d8f022a4578",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_2_vae_3.json",
+      "record_sha256": "fff60517c241065a2b15b3eea66a94218703ff02693016b4fabd3ab799c43a3f",
+      "origin_sha256": "0c56333fd710cfadd076ecf61459d20a9d8ca4258679646a2e0c5f9d7b8dca6e",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_2_vae_4.json",
+      "record_sha256": "bf5d90b3157276a81a016aa03d81b9491e1c627d2861a8085e527c24d2ff635d",
+      "origin_sha256": "8bd54cbc513d5f8e67892626a8890e93d3b109104e170f773988aec1f278f8cc",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_3_duplicate_real_-1.json",
+      "record_sha256": "dac9aaff4d690577a50d6b0b589642bf4ae8665670329c90317d513862cbc6de",
+      "origin_sha256": "0ecc5219660e98012e2b123ce599eca540bc40c8a8bf1a4c844a710111f61c14",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_3_step_baseline_-1.json",
+      "record_sha256": "eebf8f6e4295ece821a4d9a8dab217d0978092c5ef9daf7deddf59c10002ce02",
+      "origin_sha256": "e2724376ce91001d4b347f1212191f52fb1c0f10864dbea850f51a9fb145ac8a",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_3_vae_0.json",
+      "record_sha256": "c89e60edb7c84c951b6f665b3592af6921aa00e445eb0c63f5a01d3fd4a8ddb3",
+      "origin_sha256": "3599bbcb258f205df7a13ecc75c7bb2efe38736d5babcc8b34773ac0135754d8",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_3_vae_1.json",
+      "record_sha256": "e18da61377cc7bad249af14ea889798b676504a239763b71db1c4a8e27669613",
+      "origin_sha256": "ae1c24d8a36ac39a2e6e49c2b748c92dae37c22282a3930556b5e2b8d424456e",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_3_vae_2.json",
+      "record_sha256": "392ac1ed820d487e6c08fe9ed5db246d2bab133d3be0519d198e6be6ee2b9273",
+      "origin_sha256": "44774e1a08c820f005a27a448748b3d746149a3e491d3903cae980be264c86e6",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_3_vae_3.json",
+      "record_sha256": "b70c4eb700e030605523f6da9357bff026679117a876e2b3e1125e5e2ffc67e5",
+      "origin_sha256": "2076ec55d26b7bb968cc76601dc8705a249ffdaa087d65b9817cbad302817cd2",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_3_vae_4.json",
+      "record_sha256": "d3cada05e8ef55a950e6eac7c21b552682619a661f14929359b1eed7ec212c8e",
+      "origin_sha256": "527a8ae8b8620558e94bbda8fb909ecfbbba416799655c34c1c2a4e253759423",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_4_duplicate_real_-1.json",
+      "record_sha256": "01c98abeebbf1bf4a0a1e1f6dadfd8e9d6f063b863f938902d22e0461597f969",
+      "origin_sha256": "e3e138f740c041d3f5092da890520d859361eea1976e37733eca496d9f724dd6",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_4_step_baseline_-1.json",
+      "record_sha256": "bb19f007bb7f29f54cacfa1c768e513291689eed1e7818a931ad6de2d31305c3",
+      "origin_sha256": "a4fc631f1cc4ec67f89853ac0a226ff3e9e644eba9d33a3efaae615394b036c0",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_4_vae_0.json",
+      "record_sha256": "4b5909331dcb1e7317dca4f0075ad8237da8c3141b2145e77216064f6efa6988",
+      "origin_sha256": "cd0e33f593e4e50f551d160505fb51e3f78fcd2f8c3552acf9de2e0f57f197bc",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_4_vae_1.json",
+      "record_sha256": "9ddd887bbc2937411e9338f9e3cd4fe85e5d2bc47c8b2fc2e314f8bc438baff2",
+      "origin_sha256": "716ef6f6c3c6fc2a60d29369d46b265d1f4048bba1cfd82a83d68be55aec296f",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_4_vae_2.json",
+      "record_sha256": "47349ac45c7f666a8da205b998ae125af11fa7b935dec8dac7f7d4dee86b0838",
+      "origin_sha256": "21298395ab92d675314f4745c49afb3ccb031e8451b50a9789b7d21ff88a9590",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_4_vae_3.json",
+      "record_sha256": "f12bb231097b7da6ed1d07bb66eb5d7a5a8667030167f2c480f18bd0c0897c62",
+      "origin_sha256": "bb39cf5d721a042d20bc38966ee4239ad87683bb0bfa43c2744473e1c62b87ff",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_4_vae_4.json",
+      "record_sha256": "8a14eb1bd6817d00be333e3adedb749f305204c18e2732660756e8a977c9b713",
+      "origin_sha256": "79d4abd691cba46e9508c96c6e58428b0d983fdab3cd186b53d30fecd212d446",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_5_duplicate_real_-1.json",
+      "record_sha256": "db8ebab59ab3f2ea992b7ecc7d85c14618cfd988cd8f38b7f2467131065bb43b",
+      "origin_sha256": "cfa49ddda1c4c42d06ebfa31a1eee5126bd1d4a9af4be51fe2b105d9641f8c83",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_5_step_baseline_-1.json",
+      "record_sha256": "14f665473314e7e655ab0758cec080f48a4a654f8209dd7536f55213e3230266",
+      "origin_sha256": "3cd6b309d3d278eca889dff379771981c05d1a344e8ed9d03d06ec6afb940a65",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_5_vae_0.json",
+      "record_sha256": "5c40442606094b16422c0a63a52f09f3f7f47308f0290cf4cd72798b358742fe",
+      "origin_sha256": "7ddd84b3ad922ecbe45b74375ec230a9ed2da85aa1c797620192358d98c7ae6f",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_5_vae_1.json",
+      "record_sha256": "2bc8ca4beb6945b3fe17d9f326841db835e92e03887fcc255d2c076e7de2fc49",
+      "origin_sha256": "526c12bbe2abc3f8dc05c8d66bef3659aca24fc2dda023426ffdc3f91a8b33aa",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_5_vae_2.json",
+      "record_sha256": "b4373e2bc73558510497556a9801db5f492a059216df8a03c95b8ea7cd148910",
+      "origin_sha256": "1247fe3a1de877596c42982699ef0a2179515972f0b325de6368785501a02640",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_5_vae_3.json",
+      "record_sha256": "235d3f1b15de7b514c9e332e74d47bd243ef28028678f9fee69514d3488ac5c9",
+      "origin_sha256": "064c405df8f89d43c8e02748284887810465d2d73d1e646e37bed8c3df43f4cb",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_5_vae_4.json",
+      "record_sha256": "b057f0b0054f025f4561110574f8d232d518e03773e2f5e96da223e3181be7f3",
+      "origin_sha256": "f7cb3c85fa233e6c9e67c37e9cdca53a708212a3a4ccdcfa654e9342f996f729",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_6_duplicate_real_-1.json",
+      "record_sha256": "6cf2ca2a13713ee903ed14324065565d1517e4370023462ac3d87764530f8d46",
+      "origin_sha256": "db92318618828b10078ec447ff150ef79866fc517f23aae330f97082ca4b6bcd",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_6_step_baseline_-1.json",
+      "record_sha256": "e667863ce28c2f934aaf302e889e48717072a8cdae89a8df49defcc36ecf9b14",
+      "origin_sha256": "bf7cdd17f6bd9bdbcdff7af77e468c3fd503e84950051801fb225c1087b566d3",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_6_vae_0.json",
+      "record_sha256": "3c709a004cc2302a6a9dcf2b2be074a50612edfdce08308c83d5ff7a7f598388",
+      "origin_sha256": "51c2226b2384e531de03c2a7c10e09aa696253f0b9d0fd12666a4f64ffc36c8c",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_6_vae_1.json",
+      "record_sha256": "6bc8f545995e15f681eaa83824a1a3d37411fabf737a6a4d1d294ff48e627377",
+      "origin_sha256": "78fcef663dca81d4d5299815e23ad665d0acd0f8fced7edf3e3b258b076b07ab",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_6_vae_2.json",
+      "record_sha256": "4e9376af81ba9462b5835fd010c8a0d944aee7d984c204b95c3bbe7927ad41a0",
+      "origin_sha256": "41dc9f2fc0192138a21cad05d8caf96b93c0b690528ae3e7edb44023d7ea263e",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_6_vae_3.json",
+      "record_sha256": "c2674ac7f2ef0feaf45ab4df59899185a56661ac9e86a34da9d671e64c06ecdb",
+      "origin_sha256": "7e8daed74b30990aacd0f21ac7f67bc9d4d8f78df6699596e4985f668dbd535f",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_6_vae_4.json",
+      "record_sha256": "4c4fc7bdc54efd8b8e8ad7c21901068af4d5bef917095088d2ee37427c9729e4",
+      "origin_sha256": "54adaf614773214aafee0f109cefdca155ab08cb58a3b18e1f8fa0f4c5c21bc6",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_7_duplicate_real_-1.json",
+      "record_sha256": "0357763f794b745dd9830e83afb71ee8adb2bec418c924bf0b9adb935117bb14",
+      "origin_sha256": "6018c1a6361be312b4fc531a7f3c52f9e3a38802a8a38b0e0b850e5b3e261410",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_7_step_baseline_-1.json",
+      "record_sha256": "a426ed14d9fd68cf98c977b5cc880438fe99bc053cc3f566f9f03f8824a74183",
+      "origin_sha256": "c64e1ed367c11f3455bd698e220d9e2170daa0d5786d11a5934755605a60862a",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_7_vae_0.json",
+      "record_sha256": "3a59f7fedb09c197213964ae9033dd16b5b672fbcc6cd9f487c83a5eed7e8682",
+      "origin_sha256": "d9f1f245d21453924b97fa840159e57dee86edb6e72157d329d9bb5b419bdcd7",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_7_vae_1.json",
+      "record_sha256": "a7025eb190b3ca8b7406b840058d1570bd7f1860bc7732ed3016670719a46844",
+      "origin_sha256": "f1284307474d02dc42f11d92e2c7fa2fad97fad1d01b243977c65f79a1bc6415",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_7_vae_2.json",
+      "record_sha256": "cb27270be0b89288af66cb1600cbd60ae444993b38b3d80a7e7fc651d0f47c71",
+      "origin_sha256": "9a4ee7d0047ef0157f5b0d52b32c6dbc13bd29c388dfda3bce61aa4e5f173e04",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_7_vae_3.json",
+      "record_sha256": "5130bd92d6400fcc1fd1b17504613c4ed1ead9b4b559092b53966d552a34ffbf",
+      "origin_sha256": "e871e2d32fc500f1d69fc45dfd029b83fa85dfb1daa780362f0b51795f0656d7",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_7_vae_4.json",
+      "record_sha256": "ad045bfeaca6c056b275ecf2f05140bb569d725a5a428c050a94675115fae798",
+      "origin_sha256": "58a3bffa1c8371ff54ced2237859bc2ee28d66578bb7a79d2c63f0f6de770ccf",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_8_duplicate_real_-1.json",
+      "record_sha256": "c5b88724c83a121ded25bb5eff9412193a696740900d156196d567d1922901c2",
+      "origin_sha256": "40f6be11464a8b0c444858f2ed5bd5916a603b66ba9d0024fa79f92e10f3395c",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_8_step_baseline_-1.json",
+      "record_sha256": "630438dc1f42018f5f54dec3713338c5c5cdf5350a156a97921acece2fc0532e",
+      "origin_sha256": "03c00adafc3aa93ddb708b19ac7e1368301445d8defd1334526bb5ab7e0e667c",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_8_vae_0.json",
+      "record_sha256": "7689d2ed1fe19869c5fe352a18f2ae3602b4d70930712717d6f94a8a0df6ed14",
+      "origin_sha256": "bb7318ceda10ab506cbdeff990fcda3473715b36b2d558abe042037f5ccbaefc",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_8_vae_1.json",
+      "record_sha256": "ae294685b0a75731a803b09da9ee3bb246131832f9be39a332ce1386692758b8",
+      "origin_sha256": "cbd0cef631367f87d52a78d1a5139be2be00553c77b242f10ca4e69f15b92408",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_8_vae_2.json",
+      "record_sha256": "6d57bcad02bef226f8b772369fba01e2d6b104a23d6f31524af729289aa53e18",
+      "origin_sha256": "f4c60d615d9e3f8003a0702ae9e10303707b301e79792e1f960af5065e2b4a62",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_8_vae_3.json",
+      "record_sha256": "785dd757d43876fda91f8877f5da72221f9be69ddfaadad87b66104649b9cdcf",
+      "origin_sha256": "cf7ab211242afc0ee8fb4954d68e7d44a02ae1151a7297c9f8a3db41b7c6c261",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_8_vae_4.json",
+      "record_sha256": "349b67458e5360078b751a6a7da484a39f052fff395ec0f0b3ca4fbb483842a7",
+      "origin_sha256": "5d843b50ef2cf8926837c8fd7606204f3e5eac7fb83a8f72d66d3153a5c471a8",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_9_duplicate_real_-1.json",
+      "record_sha256": "ec3bf347933ece3bbd2720d91415ca2f951ef3e34ba88fa397e6601f12b99f25",
+      "origin_sha256": "aad3aca2c9415facf4d1dfeca04e80dc2374060b2c4c2670e4705e852904d518",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_9_step_baseline_-1.json",
+      "record_sha256": "6f37445315fc3a09f9139714319696dbcfe6e72b31c1afa3ff9064008bc19488",
+      "origin_sha256": "e35cfddf2b010bde634c49cd1d9b81739ad19dbc18c9c91bf60f42f4d2443268",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_9_vae_0.json",
+      "record_sha256": "6e837d0d749e2a2f3f8a87ca4a5d15078b90fe635ee0115c71fddffe8372d3ad",
+      "origin_sha256": "99fca009c7fffe06625cf1a58b3e57158fc51a71d862df099bbf60852d53d7fe",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_9_vae_1.json",
+      "record_sha256": "7a9f5d6ee338db23e4298a1a6cb63b834fcb23f7447e038e5eb6231f5e358eda",
+      "origin_sha256": "643e98d36e976b3881d7425be79d475eb71ee8d78543f5fc4bd17862f5002e83",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_9_vae_2.json",
+      "record_sha256": "3883de4863de4ee763e3ef695ce09d4a62b3445bf54fd3dfb1d10dcfc4628ad2",
+      "origin_sha256": "3b947e5529f689b5ce78ec5c43dcb874d6fce34fdde82bd660a48f999ccaf1f0",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_9_vae_3.json",
+      "record_sha256": "28fd2a4ede3ccb986d37a94f1f5d80eef615e175eb12fe61b6eb33bd48468ab7",
+      "origin_sha256": "3d3967ec91a475b74b3f664234a12b7de7cdfb83200eaf447381efa4155d96d0",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_9_vae_4.json",
+      "record_sha256": "c98a2bf920f4146e72691eb4c7c350e92b48966a88c9ce13cad8c01282d1d11a",
+      "origin_sha256": "6701c30ce9c04d7a45b95a52c5aaa584bc4f8a078f98a11aa38c97bd50413b8a",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_10_duplicate_real_-1.json",
+      "record_sha256": "280094b0f9ee6cef69b648706cdeda48030e22600fabc769b718cc98baa76f1a",
+      "origin_sha256": "f973e437b594c3a1f5b7b8e0040f0454d0835cf22ebeea2fe6cf591710d6fec0",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_10_step_baseline_-1.json",
+      "record_sha256": "085049a31b1a515155b4eaf23bb58d252d7de8c4279a5344a9e34ed06ad59fcd",
+      "origin_sha256": "33ad581f2af58e97d154a75b50387d63a6507106f2384b41a8883db1eabe1a4d",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_10_vae_0.json",
+      "record_sha256": "d24a81a8e1d8e2c6f4ba8f2d81fb0e832b4d30b0973448345bcbef9f5e116207",
+      "origin_sha256": "ed3d218df73fd907a2866d0eff07225c0025bcadd84ef20bb5d9833b24f28bad",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_10_vae_1.json",
+      "record_sha256": "7ffffa2d717ac11a275b06a17bf2ac3901b6b6dd62b8ae448700c184b6a6690f",
+      "origin_sha256": "3b012ef3f5d2f50a2ab18c518ed6546409b83b2b6303236fe5c08986ce25800a",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_10_vae_2.json",
+      "record_sha256": "3830447e34bb53e21e605807321a7caed9deb3d901e890a926522fbaf724d6ff",
+      "origin_sha256": "3f68c96e4bdad91796fd1b82f6c07c06b8039ad7dccd544b254c1e9ead485528",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_10_vae_3.json",
+      "record_sha256": "32a7d03a87a009033dd20abada47411d7380d8edff7d7a584cea67d3b0c759f1",
+      "origin_sha256": "c565ff1e088cfd6c40f7cee9953c16b2bb8e6cbceadd16f942534a8227295947",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_10_vae_4.json",
+      "record_sha256": "3e93d3fa9e16233fe2bc920dcbe19c0fd557328fc0b19d6f36a74296d69387a5",
+      "origin_sha256": "aade4fe591c4c494553d01bea6542c1e65d76762d6b0a06de15e7256c42e0587",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_11_duplicate_real_-1.json",
+      "record_sha256": "9b5c2d033672f36cd42ad2b87875aa8480ca4e6a11e8ee44538de8450cfc8b77",
+      "origin_sha256": "c392d20fc68b7af6e188338a5eefc733db9ecc5bbb4bee5bf820912b65c2cd0e",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_11_step_baseline_-1.json",
+      "record_sha256": "186f77af213bc65bd3be7796d12d1833460199579b881f7f614988fe92c6c076",
+      "origin_sha256": "ced11d81b183000872f48ce9d73be6af38a14dba4929e52929512bd4bd8724d4",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_11_vae_0.json",
+      "record_sha256": "46caad8e6733b9e6c7c324177fe9c6c5fb9e872df09ee9f17ef67e6d6527bd1d",
+      "origin_sha256": "620519f7d358cfa73e794737a6f3ddab17e9df10a0be5543d11d0d712077344f",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_11_vae_1.json",
+      "record_sha256": "f756d09cd9c2e688b9c47670ddc59d41f0f66ec2efade80c51b6eec5373099f7",
+      "origin_sha256": "ce7ab14d7479e8bfa4e50795396e5481ad90dd857981e591fd8b13d6c3097af1",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_11_vae_2.json",
+      "record_sha256": "2ed99f6195df7e8dd980a2ea1b45c6ab96f2262f247e2cfb9129512a6071bdb5",
+      "origin_sha256": "2e45d2a762388e902ecbe77b6e52488a2261db449ebe96c14a04be3aa9a9291d",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_11_vae_3.json",
+      "record_sha256": "5b7b95c28f64dafdf97f4719b8aeed59bead4f392438b255d44bfeeb6ffa4eaa",
+      "origin_sha256": "85bc4d45ad53a602ab8e775b16c099a266226a627dab7b710e41fb16cf36e34f",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_11_vae_4.json",
+      "record_sha256": "48a46636c72a86e043ee91ae4f503e70a3b023df610b5389bee99aba38ed73d8",
+      "origin_sha256": "4307d488237a1451e33dace4b2d534665318c1aac1cfc13c432beb9b20031bbb",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_12_duplicate_real_-1.json",
+      "record_sha256": "842e7c54d8c6df11960abe29865836fee590fb08a01238621de026d22d1e6349",
+      "origin_sha256": "736f54740bda35da38b2fab649252b911ebb4cddbf653d07b0b79241f45bddbb",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_12_step_baseline_-1.json",
+      "record_sha256": "ea96128ccc97e4b505544232e89107e38204e9a019689399451459f4de429381",
+      "origin_sha256": "6d0a590728a449a5c643a70312c3318c64ebbdb53b4318dc7f406367428c69f5",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_12_vae_0.json",
+      "record_sha256": "07dea0c46321c43f52cce17d7e67711043eefe58455202ee1ceee35249c5f6d4",
+      "origin_sha256": "887a3245929f283d94c1db65cc03665e038b69b6cb1789e8283c84b3ac8cb947",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_12_vae_1.json",
+      "record_sha256": "a09b7c701be9e746b739e6574d9995e01320413f8ee4a7f958a7fcacfa02d8c9",
+      "origin_sha256": "37a0e60a6ad74bf1eb3a05bcdffa08f7aeb25e003a88e7ec760f81abb97272f0",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_12_vae_2.json",
+      "record_sha256": "e89cd8fb4d95af592b43bd63011530cad6a86c63e0df3eb1a7eb6009109d094b",
+      "origin_sha256": "89385b28b358ff754297cccaf85e20c87b5bd01859e91c97337728bb488d1684",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_12_vae_3.json",
+      "record_sha256": "853f45aeab119279efb936805ed18de9927c63e72031f6136ae2a2077322e37d",
+      "origin_sha256": "c301260ba5492bb7747742ace5307a8d8f05947d98b0f2669ac7a371dd2e2ebd",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_12_vae_4.json",
+      "record_sha256": "235e1938e2ab68405c3c079b100472a434689a102d34f699222e0dcc9383dd4c",
+      "origin_sha256": "5dce4ef85d52c10d2d5609ef96d99ad28dd01fabd195a65b54a549e63f5cb26e",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_13_duplicate_real_-1.json",
+      "record_sha256": "eb15360374193b79411fb40b43f3b5f9f201e3f424e2fb250212a94c36bf5621",
+      "origin_sha256": "4d3cf3000b721a3c8579ca2c21bb67378fee9020aaf5f4db97de3572c74c747a",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_13_step_baseline_-1.json",
+      "record_sha256": "7af4cebb7fdcc2b183a47f14cea5dafe4d17a8eb3baae34e700da8bdc6e42a7c",
+      "origin_sha256": "4f1712581426b097c6fe99e6eb3424efeabf24813c85fdccaf3322d0078671bf",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_13_vae_0.json",
+      "record_sha256": "424827a216ac9f03d094ef00880b948e0b7ade0207137c4615f291a15e7c9117",
+      "origin_sha256": "d54995e14e10c637c1ed48a783204689b4ece2cffa6e9f1ac6130a6eba61388b",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_13_vae_1.json",
+      "record_sha256": "34109b0bb62c7529b556a218ca192c165c0c8ef2f638a60079a0f20c7d6e7a9c",
+      "origin_sha256": "cd48a95b05d0a093a9eaddd9ac92fd9b44ae3e6e054e323341897645895afcf8",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_13_vae_2.json",
+      "record_sha256": "144dce37c74a51f2485f2b454ddc0469797de14df82774aeae82ad5511990394",
+      "origin_sha256": "e423a085d4f5be6900a2634691f381192684cb2a3d956e7f051834d73dabde92",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_13_vae_3.json",
+      "record_sha256": "3c54986501540487ab9157ac188bc5b618db5a66c3a83a1c71147742fb29cfc6",
+      "origin_sha256": "993b2976ab6913fb7b6d10aec2e9f02782e85e07d969f1997fe899e8f2eb6b19",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_13_vae_4.json",
+      "record_sha256": "967d9a8125ce81c79ce2c73dc8a866c9f67c576e1b15dac797bde734c8892f2b",
+      "origin_sha256": "ee982c8e8620bf46addf46c266c795101d296fac1b566aef89aeb7a36b79ab46",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_14_duplicate_real_-1.json",
+      "record_sha256": "64972472e0ca85529caa00df1d52a9865b7407f03c4f6924e0c1ae0bbec3feb5",
+      "origin_sha256": "3b35f5da5e9eab8d9e2bf5bf1763c80a5ff4777ca9c7c562a96634cad16e5a66",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_14_step_baseline_-1.json",
+      "record_sha256": "33b928f26a1365dd88ca205c70978e5904dd3cb72c464b3129f7fa46b7dab14e",
+      "origin_sha256": "863e5290bd8bf44ccb824ea7a553cdc6ff62fc2498db5be1231271201e4873ae",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_14_vae_0.json",
+      "record_sha256": "ae9aca7e712df080c3da10aedccde4933dcda280351f1802d1454f5646ad9598",
+      "origin_sha256": "cb494c8ad5a5bdedccfa2516f3fe2b9135fe09e0d507cc4907a9c9986106c25c",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_14_vae_1.json",
+      "record_sha256": "27c289218519271d0ac11d3dab81bfb9e3a5a90341aa6444cb2c4930def667ac",
+      "origin_sha256": "f7b469a6ca430aa80b72ebd485ec1bf5e54363d7b037cd85d629cd542c04ec86",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_14_vae_2.json",
+      "record_sha256": "d018788b009c9dd06da9453e33969e3d8ef9403a8758d7c61b7fb22ea7f9e82b",
+      "origin_sha256": "dd8295bb1e0a7c81035f89eb8a7c34e3122149936ef47ed85377031cd0da8129",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_14_vae_3.json",
+      "record_sha256": "0dc7e735faa013b7420bb79145eaeb30d339ff7c3e00dbf753dbb2829247a4bc",
+      "origin_sha256": "dc4bf6374dc88c3d4ff01506fe33f0bd44e211484705f1ebb9f148523ae6b0b1",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_14_vae_4.json",
+      "record_sha256": "492c434676722dcb0c7ffa3ae6f9426bde4ffe2c3aec3526fe35bc1429693833",
+      "origin_sha256": "fdd541718d722a8ec7d6c7a43dae67fac2abe18b9d7b3689e709443f86e33fe2",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_15_duplicate_real_-1.json",
+      "record_sha256": "0b68a1fcb5327e96b128f56bf6589d2950881b13fb45381e5ba35bc6b39199ac",
+      "origin_sha256": "14eb7ff06ff4568c213459a5a235e9cdb780d19dd2e15c0e053cbcbb22d86ea4",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_15_step_baseline_-1.json",
+      "record_sha256": "5e61428fb98bf19964a40dadc1f4b63796c1e0fd1803bfe760d0b6e587a893f6",
+      "origin_sha256": "2996062007cd2d5bab4813136f2f26ae7691b4eac23d8d7f02004961d3bf3576",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_15_vae_0.json",
+      "record_sha256": "ab4805583a8d8e09eadd55156a5ef03ac4ebcc0b5e0988c9c540e9735d8d3459",
+      "origin_sha256": "eaa2459c4cfc86a6369ee603653d62f2160bf7cd439dcabaa7efecc78b5d6f01",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_15_vae_1.json",
+      "record_sha256": "30696e0e2e9f15bcc9c94e7d14f2d8fbf963ed9249ae9ed29d68bf75312f7ea2",
+      "origin_sha256": "23d3269b81567326d5bdda9309727a993708a68ed2e40669f65d01bf8acedbf5",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_15_vae_2.json",
+      "record_sha256": "c3cd1e2d191d15353dfa6772d37c31f6095100a4ab326e9d26488c042717c848",
+      "origin_sha256": "0d8e176e8915866b84c727f3eda2d053b048874db931a9edb312b28186ad81ec",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_15_vae_3.json",
+      "record_sha256": "d0fe0eb8a65c5073287b57acfc41d0208ea512be1a5d25da41426eaef3561925",
+      "origin_sha256": "0c3071e1a1ab1d05edfb570f1fe3a739ddff10d03f0aa512dc6670dddeeb7da9",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_15_vae_4.json",
+      "record_sha256": "2987650726a623b940f7b3ba037068a8a8e9368f78e74141a2a23a7955015c3f",
+      "origin_sha256": "3512c6dd4d9f4ba5dfb8375d5731131f66a3bf0422362ddee5695c03c6d2068c",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_16_duplicate_real_-1.json",
+      "record_sha256": "83e6ffa2a774a674943b00155aed5ab5a8ab43924605530e2f7657a57ef94e06",
+      "origin_sha256": "9de27bd443e111838f9bf0bb5fba8ab9f05a130e9612ff93196b712341844536",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_16_step_baseline_-1.json",
+      "record_sha256": "b916c9984552362f4b85dd6b4176d559744c7b0507440aaf976871fd8cd68dff",
+      "origin_sha256": "874bd1f740f8143a29cff0f3dca15fe795a8bf1e066aa2fcc72497b0ba242a5d",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_16_vae_0.json",
+      "record_sha256": "84bc70da7ab8a676747dfb5753b2f8fb8e624af6758cb75ccbac17c3cb75c335",
+      "origin_sha256": "6cacd15f9f98906267aa82032ab27c26e356f475220114e582021d867ae09152",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_16_vae_1.json",
+      "record_sha256": "4f68634ee0f40e6cbb56d806e6d8869008956eae5b49b335216514ecb3389b3d",
+      "origin_sha256": "faff96bb4456ae078d0970321e8ac24130d4a5ad5d1daca3c1eecb7887b5d9bd",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_16_vae_2.json",
+      "record_sha256": "7761b4abc8cbbe1d91d74251597c7c40b372fd899a6ab4ac31b42d7d737fc4df",
+      "origin_sha256": "a3cd51bb93068e6b33aad2916de76e4c0fe76c9d3571b72a56249c011ecb32c2",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_16_vae_3.json",
+      "record_sha256": "3f19675b6e6fc75388c1a67d0e952db7a610b772cccb8fddf8d99ab3aa979fc3",
+      "origin_sha256": "15a2f82e080ddda6de22402f31889013816ab501ea7c9dafa18dc9cbc15f1aea",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_16_vae_4.json",
+      "record_sha256": "ebc72eef48c9000dbb7c69fab1a26bde0b19736db4729e67647eefb36d5a5f0e",
+      "origin_sha256": "d0ea8d5990f49c35623ab910610d0388c894b9f08fb8e952ea5a3da1f33a0988",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_17_duplicate_real_-1.json",
+      "record_sha256": "4d92269957c3959bb672b88899ef449894bb0977f9b42c0b1df04dee5ba4532d",
+      "origin_sha256": "87a7df030d1aaf76630d9dd6cf13102261ed121b8e8b1d033161f357fbf26335",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_17_step_baseline_-1.json",
+      "record_sha256": "24c1b6682a00d39001bb276f5e0f506965d4376389a97f4e7949d2ad255305c7",
+      "origin_sha256": "7ccabee73dcbf43c397815e46870da0307cd2b3af36c318eecfe845ad346f61e",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_17_vae_0.json",
+      "record_sha256": "fccec62eec440eea3f6d2d20d58185c5dde2a4b2e3bff392abbb8cbe2746c842",
+      "origin_sha256": "f6b5431c0fb76fa569174e449c11537d60c0e984e7de736a56bc6cfd9c974f6c",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_17_vae_1.json",
+      "record_sha256": "718b1da3b91c425790fc70e395a9e547f4cff1ba923ac24fd49d177bc924b22d",
+      "origin_sha256": "f50bcd6c6adf9eea8ce793894bc743f9a46af77afe60351754c7cd988cebcb80",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_17_vae_2.json",
+      "record_sha256": "2c8967f1c1e2877b718305803a8bbf431486658016db28d0bb012e62e49c8461",
+      "origin_sha256": "fe0ed5b721497c25b0f4a9b81076202386e8d6114e9e3ce81d514980615143db",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_17_vae_3.json",
+      "record_sha256": "fdf788f60479ae98d96cbd1c9586d1d82b634dde461774d67a265e7e6121538a",
+      "origin_sha256": "b96f082846c209f69a1636368a2482177849c1ef8a64ea4093e47399aebccdbb",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_17_vae_4.json",
+      "record_sha256": "9d1c4ae484e3a595e942fabbb5877d1e8184a5a8a23ce97c256c1387c78a0d2c",
+      "origin_sha256": "d2a2fa1a89c5324f024c9b482e6b083fac3113326a9713f01dc83ec2710565e7",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_18_duplicate_real_-1.json",
+      "record_sha256": "d13c94db83fa5e232f31bec5bbcc949d29868692cda789fc718505a443dec941",
+      "origin_sha256": "f2af580e54a5904bdc890667068b34ee0626dd28c22cb40fcb69dc50ff9dad70",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_18_step_baseline_-1.json",
+      "record_sha256": "59e00dc25381af34dc65792184aa8c27ff24a7da3258c9401e8ecf709a434c1f",
+      "origin_sha256": "5fe3e1dda41429b82c419a9ffc6c8267257fccd7c851bd14a8e1a51c94acfa47",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_18_vae_0.json",
+      "record_sha256": "c31532d3564893abad1b9adf840593e44502d1caae446171ba35cca8a4844de1",
+      "origin_sha256": "95adfed66fc898842be9907801038e12712c5fd48b1be2b94407275705e8c874",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_18_vae_1.json",
+      "record_sha256": "176bbed3771d3dfce9aaa86644ae93ff5e9e4e7a1dd4913fd0151be9725dcac7",
+      "origin_sha256": "b0be8a0d094889b99047a6bdd5f6ecb5476dd01c9310ecde34b6b9f47d7cd304",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_18_vae_2.json",
+      "record_sha256": "fe337af849f0b132c2dccd83698286e1a0aaab39a857e893dfb8790865af9708",
+      "origin_sha256": "81811f27a7de3c784fb9135a4ff62b6f4e944263d986f68cf2d2e488b7fbd82d",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_18_vae_3.json",
+      "record_sha256": "679cab7e95f2a183851684a0c0dec9481908c13b2d514caba250ccf3cfbaa272",
+      "origin_sha256": "dd20784aa3fed88969cb46be29b785d966df6d99e24a26be05c199ea1bb92ddf",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_18_vae_4.json",
+      "record_sha256": "a0af6a2d54964342403cda664ab995b6664b8355df3e57f0486e834f202f32d6",
+      "origin_sha256": "508191818800be3e3dd9a7e1394393e96f60c4eefbe8cf0d3ad807ff4b335a01",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    },
+    {
+      "record": "replication_electricity_centered_19_duplicate_real_-1.json",
+      "record_sha256": "67739f75a88568ecbe9dff35e92f77e52ee58b3424335321d566eab55ca1e183",
+      "origin_sha256": "0c22d3d467dce8a5ff44c22dd11b7ef88e1e97a6f6dc238416dea18a973ecd90",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_19_step_baseline_-1.json",
+      "record_sha256": "e8ee14db9b1bdf2d8480f4c15b944a7bda50afb5dacc14d0f3d360e509dae375",
+      "origin_sha256": "af73e32da997d3715e1b2f6f0e6bbe36806c8b9aee10eda43e0d8bc7b793dc0c",
+      "pool_sha256": ""
+    },
+    {
+      "record": "replication_electricity_centered_19_vae_0.json",
+      "record_sha256": "3f152f5e36a2470132b74eff1c149a055d2cba7ed24c4a3b77cc12728b6d5309",
+      "origin_sha256": "bc726cbb9e9485354f6ef4cc7dd64aeb1980a4e2c1b0bc2a7ca44e1dd158fafe",
+      "pool_sha256": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d"
+    },
+    {
+      "record": "replication_electricity_centered_19_vae_1.json",
+      "record_sha256": "8a4e722cd29eae6e87abe8a6f9f9f7b773a80dccdb13de6f75a564672dbb2e92",
+      "origin_sha256": "5393e160aa8aa19d3bb987d0b769f0ab274d9c4e80277172ae6def77af735125",
+      "pool_sha256": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+    },
+    {
+      "record": "replication_electricity_centered_19_vae_2.json",
+      "record_sha256": "0d90b70052deb956ea613ec0912275d7263b15119a46d3ee7ab41cf07ed90ef6",
+      "origin_sha256": "11447c4c7fe10bc1ab97dec99fe1a794747fef6c4c1105b4cd715ecf583ac5a4",
+      "pool_sha256": "ef9944d28aff083f3a31ed8c8f10553133d108fe0333331ee1d7a03b2a9d2352"
+    },
+    {
+      "record": "replication_electricity_centered_19_vae_3.json",
+      "record_sha256": "7db4676a2cbce8267f7abb72e4dc4e7c16d9e2d2fc37fbd923dc67cc81ab2aec",
+      "origin_sha256": "31a700c6e7193ec2fd5dab51eaaf2758f504a749cc3b884e9059a2d040fd1d7b",
+      "pool_sha256": "b25b99e11e8c2d02d0f0952c5d28953d833d6575880c956081d8d697cf8687ab"
+    },
+    {
+      "record": "replication_electricity_centered_19_vae_4.json",
+      "record_sha256": "bd6f5c87cd23195c7d93c4b87e3014b803b6cbaadd8f3495963d18e2b312c90b",
+      "origin_sha256": "93dffceb03b843287f2f62bcd24966679091520fdf5f1df662c49797aa817fda",
+      "pool_sha256": "6ffd7e10c02322de2e30e807d73a6c16b971453e0c8bfb4f294bd44b7fc447f0"
+    }
+  ],
+  "pools": {
+    "0": "b7762dd6bde32e29aa4854b8a9c5e77730242bc0ee1a513422c449d848d10c2d",
+    "1": "65979ce9495eeb4ffc36514eab21c10a5dfd0cc15554b222f17d3d1496a99210"
+  },
+  "environment": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce MX130",
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "numpy": "2.4.6"
+  },
+  "scope": "post-review fixed subset sensitivity; no independent test period or new VAE pools"
+}

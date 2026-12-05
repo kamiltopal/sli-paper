@@ -1,0 +1,4 @@
+pool,daily_power_pct,lag24_acf
+real,86.77,0.9162
+timegan_0,9.63,-0.0478
+timegan_1,8.25,-0.0305

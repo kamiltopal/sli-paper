@@ -1,0 +1,5 @@
+domain,policy,qualified_seeds,qualified_pairs,vae_dual_mse_wins
+electricity,coarse,13,65,58
+electricity,fine,16,80,70
+weather,coarse,0,0,0
+weather,fine,0,0,0

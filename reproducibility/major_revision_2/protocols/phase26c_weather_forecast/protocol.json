@@ -1,0 +1,131 @@
+{
+  "version": "phase26c_weather_clean_fixed_compute_v1",
+  "clean_sha256": "84a7b347281e68267038340d0a74e80a54f27b2f267efb46b0fd447d50a6089a",
+  "audit_sha256": "44d0dfad8d0420829f1a11dc4f482768a7f9039c4ecf100d65f9eb719ed0bce0",
+  "raw_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+  "historical_sha256": "bf5014da5724795b91ce862de5245018568064b86daa5ad49b207ecb76b81a03",
+  "jobs": [
+    [
+      "0.25",
+      0,
+      "step_baseline",
+      -1
+    ],
+    [
+      "0.25",
+      0,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "0.25",
+      0,
+      "vae",
+      0
+    ],
+    [
+      "0.25",
+      0,
+      "vae",
+      1
+    ],
+    [
+      "0.25",
+      1,
+      "step_baseline",
+      -1
+    ],
+    [
+      "0.25",
+      1,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "0.25",
+      1,
+      "vae",
+      0
+    ],
+    [
+      "0.25",
+      1,
+      "vae",
+      1
+    ],
+    [
+      "1.0",
+      0,
+      "step_baseline",
+      -1
+    ],
+    [
+      "1.0",
+      0,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "1.0",
+      0,
+      "vae",
+      0
+    ],
+    [
+      "1.0",
+      0,
+      "vae",
+      1
+    ],
+    [
+      "1.0",
+      1,
+      "step_baseline",
+      -1
+    ],
+    [
+      "1.0",
+      1,
+      "duplicate_real",
+      -1
+    ],
+    [
+      "1.0",
+      1,
+      "vae",
+      0
+    ],
+    [
+      "1.0",
+      1,
+      "vae",
+      1
+    ]
+  ],
+  "bounds": {
+    "0.25": 27673,
+    "1.0": 0
+  },
+  "train_end": 36895,
+  "test_start": 42164,
+  "steps": 1120,
+  "fine": 28,
+  "coarse": 112,
+  "lookback": 96,
+  "horizon": 24,
+  "batch_size": 64,
+  "lr": 0.001,
+  "vae_epochs": 30,
+  "latent": 16,
+  "representation": "centered",
+  "source_sha256": {
+    "scripts/asoc_phase26c_weather_forecast.py": "f1f9d2c39cfbcfdb886a659ae6ea6ea120c388c1069a249685e0974331584631",
+    "scripts/asoc_phase21_replication.py": "6f4d1f69fbe7279267c10a2029e9cadfa5ba45d60b6512c240958c5f08122d8f",
+    "scripts/asoc_phase20_adequacy.py": "7b16c5e9237baf785553a26736badf7efeab5e6207545dba7e2bf023a5ca9b60",
+    "scripts/asoc_budget_controls.py": "44af3ad938ed69f33638cad5da86db79c4dca6d7e66af56643a58c34b85f5804",
+    "scripts/asoc_real_timegan.py": "5d79f6022575e29de49afe6ca0c0c70aaa96800bc1facc1030167e0705096c2e",
+    "src/models.py": "bc6d93d5cf91343b012f33754c3b8a87e55485029b74fad533c90d8cb7f73356",
+    "src/data.py": "7af40dd46195fca2890a9367f354cf6fc7346c77140530060c26c4c2b66f5020",
+    "src/generators.py": "2736293d7b7d0702b8099b8e542c4927536f7aab6f5f5231fd38bd517f43be36"
+  }
+}
